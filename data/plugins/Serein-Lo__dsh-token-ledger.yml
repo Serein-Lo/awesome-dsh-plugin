@@ -1,0 +1,8 @@
+url: https://github.com/Serein-Lo/dsh-token-ledger
+name: Serein-Lo/dsh-token-ledger
+category: usage
+description:
+  en: Local token usage and cost ledger for DeepSeek Harness with peak/off-peak pricing, per-session and per-account breakdowns, official balance display, and a desktop floating window.
+  zh: 本地 Token 用量与费用账本，支持峰谷定价、本会话与账号明细、官方余额显示和桌面悬浮窗。
+icon: https://raw.githubusercontent.com/Serein-Lo/dsh-token-ledger/main/assets/icon.png
+tarball: https://github.com/Serein-Lo/dsh-token-ledger/releases/download/v0.6.0/serein-lo-dsh-token-ledger-0.6.0.tgz
